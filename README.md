@@ -21,4 +21,10 @@ ground-truth box coordinates.
 > [RSNA Pneumonia Detection Challenge](https://www.kaggle.com/competitions/rsna-pneumonia-detection-challenge),
 > but the heart bounding boxes in `rsna_heart_detection.csv` are **not** part of that
 > competition — they're a separate annotation file we already have from the course "Deep Learning With PyTorch for Medical
-> Image Analysis" by Udemy. 
+> Image Analysis" by Udemy.
+
+<img width="1189" height="390" alt="image" src="https://github.com/user-attachments/assets/ca8517b1-4984-4d7c-81d7-da4d991ac5d9" />
+
+<img width="404" height="427" alt="image" src="https://github.com/user-attachments/assets/8c781224-5bcd-4876-9d13-894efef27bb6" />
+
+
